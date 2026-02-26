@@ -5,8 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="33e6dcc7-39e2-48f8-bec8-686940403df3" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/db.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../../Tugas_14/assets/ui.php" beforeDir="false" afterPath="$PROJECT_DIR$/../../Tugas_14/assets/ui.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../../Tugas_14/controllers/SuratController.php" beforeDir="false" afterPath="$PROJECT_DIR$/../../Tugas_14/controllers/SuratController.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../../Tugas_14/models/SuratModel.php" beforeDir="false" afterPath="$PROJECT_DIR$/../../Tugas_14/models/SuratModel.php" afterDir="false" />
@@ -27,7 +26,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
